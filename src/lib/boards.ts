@@ -34,6 +34,7 @@ const CHIP_OVERRIDES: Record<string, Chip> = {
   // Read out of its own factory image: chip_id 9, and the bootloader sits at
   // 0x0 rather than 0x1000.
   nerdaxegaia: 'ESP32-S3',
+  nerdaxegaiapro: 'ESP32-S3',
   'nerdqaxe+': 'ESP32-S3',
   'nerdqaxe++': 'ESP32-S3',
   nerdoctaxegamma: 'ESP32-S3',

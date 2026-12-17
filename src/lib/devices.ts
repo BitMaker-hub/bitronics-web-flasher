@@ -126,14 +126,17 @@ export const DEVICE_SOURCES: DeviceSource[] = [
   {
     device: 'Nerdaxe',
     category: 'miners',
-    tagline: '1.2 – 2.4 Th/s',
+    tagline: '1.2 – 3.8 Th/s',
     shop: `${SHOP}/nerdaxe`,
     keepsConfiguration: true,
     slug: 'nerdqaxe', // shares its folder with the NerdQaxe, same repository
     // The Gaia used to come from a folder of our own, because upstream had no
     // build for it yet. It does from v1.1.1 on, so it arrives with the rest.
+    // The Gaia Pro is built from our fork (shufps froze the C firmware at
+    // v1.1.3), so it keeps a folder of its own that joins the list here.
+    also: ['nerdaxegaiapro'],
     includes: (board) => board.startsWith('NerdAxe'),
-    label: { NerdAxe: 'Ultra', NerdAxeGamma: 'Gamma', NerdAxeGaia: 'Gaia' },
+    label: { NerdAxe: 'Ultra', NerdAxeGamma: 'Gamma', NerdAxeGaia: 'Gaia', NerdAxeGaiaPro: 'Gaia Pro' },
   },
   {
     device: 'NerdQaxe',

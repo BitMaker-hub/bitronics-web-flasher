@@ -1,0 +1,11 @@
+{
+  "name": "NerdAxe Gaia Pro",
+  "repository": "BitMaker-hub/ESP-Miner-NerdQAxePlus",
+  "versions": [
+    "v1.1.3"
+  ],
+  "devices": [
+    "NerdAxeGaiaPro"
+  ],
+  "lastUpdated": "2026-12-17T00:00:00.000Z"
+}
