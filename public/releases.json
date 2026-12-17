@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T02:45:22.967Z",
+  "generatedAt": "2026-12-17T07:57:41.642Z",
   "projects": [
     {
       "repo": "bitaxeorg/ESP-Miner",
@@ -9,20 +9,20 @@
       "url": "https://github.com/bitaxeorg/ESP-Miner/releases",
       "releases": [
         {
+          "tag": "v2.16.0rc0",
+          "name": "v2.16.0rc0",
+          "published": "2026-12-16T23:59:40Z",
+          "prerelease": true,
+          "url": "https://github.com/bitaxeorg/ESP-Miner/releases/tag/v2.16.0rc0",
+          "summary": "Pre-release – Testing purposes only!** · This build introduces HTTP Basic Authentication and IPv6 preference. · These changes require further testing before being included in a stable release."
+        },
+        {
           "tag": "v2.15.4",
           "name": "v2.15.4",
           "published": "2026-10-21T10:27:57Z",
           "prerelease": false,
           "url": "https://github.com/bitaxeorg/ESP-Miner/releases/tag/v2.15.4",
           "summary": "fix: replace embedded CA trust store after eMudhra compromise by @skot in https://github.com/bitaxeorg/ESP-Miner/pull/2040"
-        },
-        {
-          "tag": "v2.15.3",
-          "name": "v2.15.3",
-          "published": "2026-09-20T15:57:20Z",
-          "prerelease": false,
-          "url": "https://github.com/bitaxeorg/ESP-Miner/releases/tag/v2.15.3",
-          "summary": "fix(axe-os): derive low-frequency warnings from device presets by @vortexopenclaw in #1961 · @vortexopenclaw made their first contribution in #1961"
         }
       ]
     },
