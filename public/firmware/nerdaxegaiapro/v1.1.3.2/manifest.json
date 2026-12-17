@@ -1,0 +1,16 @@
+{
+  "version": "v1.1.3.2",
+  "boards": [
+    "NerdAxeGaiaPro"
+  ],
+  "sha256": {
+    "NerdAxeGaiaPro": "40eb2454610599215cc437c5fd50fe8cd5963ed8d1d49bbebf6d1863e9cbbfbb"
+  },
+  "upstream": {
+    "repo": "BitMaker-hub/ESP-Miner-NerdQAxePlus",
+    "tag": "gaia-pro-v1.1.3.2",
+    "assets": {
+      "NerdAxeGaiaPro": "esp-miner-factory-NerdAxeGaiaPro-gaia-pro-v1.1.3.2.bin"
+    }
+  }
+}
