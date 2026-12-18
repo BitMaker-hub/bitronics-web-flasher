@@ -35,6 +35,7 @@ const CHIP_OVERRIDES: Record<string, Chip> = {
   // 0x0 rather than 0x1000.
   nerdaxegaia: 'ESP32-S3',
   nerdaxegaiapro: 'ESP32-S3',
+  nerdaxegaiaprostand: 'ESP32-S3',
   'nerdqaxe+': 'ESP32-S3',
   'nerdqaxe++': 'ESP32-S3',
   nerdoctaxegamma: 'ESP32-S3',

@@ -16,6 +16,21 @@
       "boards": []
     },
     {
+      "name": "Gaia",
+      "picture": "pictures/gaia.png",
+      "boards": []
+    },
+    {
+      "name": "Gaia Pro",
+      "picture": "pictures/gaiapro.png",
+      "boards": []
+    },
+    {
+      "name": "Gaia Pro Stand",
+      "picture": "pictures/gaiaprostand.png",
+      "boards": []
+    },
+    {
       "name": "NerdQaxe",
       "picture": "pictures/NerdQaxe.png",
       "boards": []

@@ -197,7 +197,13 @@ const FOLLOWED_PROJECTS = [
   {
     owner: 'shufps',
     repo: 'ESP-Miner-NerdQAxePlus',
-    devices: ['Nerdaxe', 'NerdQaxe', 'NerdOctaxe'],
+    devices: ['Nerdaxe', 'Gaia', 'NerdQaxe', 'NerdOctaxe'],
+  },
+  // The Gaia Pro builds come from our fork, since shufps froze the C firmware.
+  {
+    owner: 'BitMaker-hub',
+    repo: 'ESP-Miner-NerdQAxePlus',
+    devices: ['Gaia Pro', 'Gaia Pro Stand'],
   },
   { owner: 'BitMaker-hub', repo: 'NerdMiner_v2', devices: ['NerdMiner'] },
   { owner: 'BitMaker-hub', repo: 'Seeder', devices: ['Seeder'] },

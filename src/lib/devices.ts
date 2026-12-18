@@ -93,6 +93,7 @@ export const CATEGORIES: { id: DeviceCategory; title: string; blurb: string }[] 
 ];
 
 const SHOP = 'https://bitronics.store/collections';
+const PRODUCTS = 'https://bitronics.store/products';
 
 export const NERDMINER_ORIGINAL = 'NerdMinerV2 original board (T-Display-S3)';
 
@@ -126,17 +127,49 @@ export const DEVICE_SOURCES: DeviceSource[] = [
   {
     device: 'Nerdaxe',
     category: 'miners',
-    tagline: '1.2 – 3.8 Th/s',
+    tagline: '1.2 Th/s',
     shop: `${SHOP}/nerdaxe`,
     keepsConfiguration: true,
     slug: 'nerdqaxe', // shares its folder with the NerdQaxe, same repository
-    // The Gaia used to come from a folder of our own, because upstream had no
-    // build for it yet. It does from v1.1.1 on, so it arrives with the rest.
-    // The Gaia Pro is built from our fork (shufps froze the C firmware at
-    // v1.1.3), so it keeps a folder of its own that joins the list here.
-    also: ['nerdaxegaiapro'],
-    includes: (board) => board.startsWith('NerdAxe'),
-    label: { NerdAxe: 'Ultra', NerdAxeGamma: 'Gamma', NerdAxeGaia: 'Gaia', NerdAxeGaiaPro: 'Gaia Pro' },
+    // The Gaia family has cards of its own (below), so this one keeps the
+    // Ultra and the Gamma.
+    includes: (board) => board.startsWith('NerdAxe') && !board.startsWith('NerdAxeGaia'),
+    label: { NerdAxe: 'Ultra', NerdAxeGamma: 'Gamma' },
+  },
+  {
+    device: 'Gaia',
+    category: 'miners',
+    tagline: '2.4 Th/s',
+    shop: `${PRODUCTS}/nerdaxe-gaia`,
+    keepsConfiguration: true,
+    // Upstream has built the Gaia since v1.1.1, so it comes out of the shared
+    // shufps folder with the rest of the Nerd*axe boards.
+    slug: 'nerdqaxe',
+    includes: (board) => board === 'NerdAxeGaia',
+    label: { NerdAxeGaia: 'Gaia' },
+  },
+  {
+    device: 'Gaia Pro',
+    category: 'miners',
+    tagline: '3.8 Th/s',
+    shop: `${PRODUCTS}/nerdaxe-gaia-pro`,
+    keepsConfiguration: true,
+    // Built from our fork (shufps froze the C firmware at v1.1.3), so it has a
+    // folder of its own. The case and the stand get separate builds from
+    // v1.1.3.3 on: the case flips the display and the stand does not.
+    slug: 'nerdaxegaiapro',
+    includes: (board) => board === 'NerdAxeGaiaPro',
+    label: { NerdAxeGaiaPro: 'Gaia Pro (case)' },
+  },
+  {
+    device: 'Gaia Pro Stand',
+    category: 'miners',
+    tagline: '3.8 Th/s',
+    shop: `${PRODUCTS}/nerdaxe-gaia-pro?variant=69079271014739`,
+    keepsConfiguration: true,
+    slug: 'nerdaxegaiapro',
+    includes: (board) => board === 'NerdAxeGaiaProStand',
+    label: { NerdAxeGaiaProStand: 'Gaia Pro Stand' },
   },
   {
     device: 'NerdQaxe',
