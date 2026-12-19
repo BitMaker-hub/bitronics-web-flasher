@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T07:57:41.642Z",
+  "generatedAt": "2026-12-19T07:18:03.087Z",
   "projects": [
     {
       "repo": "bitaxeorg/ESP-Miner",
@@ -30,6 +30,7 @@
       "repo": "shufps/ESP-Miner-NerdQAxePlus",
       "devices": [
         "Nerdaxe",
+        "Gaia",
         "NerdQaxe",
         "NerdOctaxe"
       ],
@@ -50,6 +51,32 @@
           "prerelease": true,
           "url": "https://github.com/shufps/ESP-Miner-NerdQAxePlus/releases/tag/v1.1.3-rc.1",
           "summary": "docs: add nerd-os-rs banner, clean up the readme by @shufps in https://github.com/shufps/ESP-Miner-NerdQAxePlus/pull/774 · fix: ping task lock order, pool host UAF, OTP session rate limit, WiFi scan timeout, log websocket fd race by @shufps"
+        }
+      ]
+    },
+    {
+      "repo": "BitMaker-hub/ESP-Miner-NerdQAxePlus",
+      "devices": [
+        "Gaia Pro",
+        "Gaia Pro Stand"
+      ],
+      "url": "https://github.com/BitMaker-hub/ESP-Miner-NerdQAxePlus/releases",
+      "releases": [
+        {
+          "tag": "gaia-pro-v1.1.3.3",
+          "name": "NerdAxe Gaia Pro gaia-pro-v1.1.3.3",
+          "published": "2026-12-18T16:57:30Z",
+          "prerelease": false,
+          "url": "https://github.com/BitMaker-hub/ESP-Miner-NerdQAxePlus/releases/tag/gaia-pro-v1.1.3.3",
+          "summary": "NerdAxe Gaia Pro firmware gaia-pro-v1.1.3.3 · Firmware for the **NerdAxe Gaia Pro** by Bitronics, now in two builds: one for the **case** and one for the **stand**. · Changes since gaia-pro-v1.1.3.2:**"
+        },
+        {
+          "tag": "gaia-pro-v1.1.3.2",
+          "name": "NerdAxe Gaia Pro gaia-pro-v1.1.3.2",
+          "published": "2026-12-17T08:03:59Z",
+          "prerelease": false,
+          "url": "https://github.com/BitMaker-hub/ESP-Miner-NerdQAxePlus/releases/tag/gaia-pro-v1.1.3.2",
+          "summary": "NerdAxe Gaia Pro firmware gaia-pro-v1.1.3.2 · Firmware for the **NerdAxe Gaia Pro** by Bitronics. · Changes since gaia-pro-v1.1.3.1:** the ASIC overheat shutdown is at 75 °C by default instead of 70 °C. Nothing else changes."
         }
       ]
     },
